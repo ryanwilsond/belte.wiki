@@ -1,1 +1,1 @@
-Welcome to the belte wiki!
+All documentation is stored directly in the repository under `docs/`.
